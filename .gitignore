@@ -1,0 +1,28 @@
+# Secrets — never commit
+voice_token.txt
+*.token
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Piper voices (large binaries; download separately)
+*.onnx
+*.onnx.json
+
+# Logs / runtime
+*.log
+*.aiff
+*.wav
+
+# macOS
+.DS_Store
+__MACOSX/
+._*
+
+# Editor
+.idea/
+.vscode/
